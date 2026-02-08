@@ -1,5 +1,11 @@
-## Hi there 👋
+### 👋 Hi, I’m Nima (@sherpan26)
 
+- 🎓 First-generation CS student at Rutgers, focused on Software Engineering
+- 🧩 I build technology that improves daily life and creates long-term impact
+- ⚙️ Interested in: SWE, backend systems, agents, developer tools, and integrations (“wrapper” work)
+- 🚀 Currently building: systems + full-stack personal projects
+- 🤝 Open to collaborating on practical software that ships
+- 📫 Reach me: LinkedIn (https://www.linkedin.com/in/nima-sherpa-v123)) | Email (nima.sherpa.tech1@gmail.com)
 <!--
 **sherpan26/sherpan26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
